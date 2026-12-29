@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "V2 beat")
-		(date "2026-10-03")
+		(date "2026-12-29")
 		(rev "2026-10-03")
 		(company "Versio Duo")
 		(comment 1 "Solenoid Controller")
@@ -4286,7 +4286,7 @@
 			)
 		)
 		(property "Value" "+VSUPPLY"
-			(at 173.99 50.8 0)
+			(at 176.53 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4294,6 +4294,7 @@
 					(size 1.27 1.27)
 					(color 255 92 187 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -5661,7 +5662,7 @@
 			)
 		)
 		(property "Value" "+VSUPPLY"
-			(at 133.35 102.87 0)
+			(at 135.89 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5669,6 +5670,7 @@
 					(size 1.27 1.27)
 					(color 255 92 187 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
